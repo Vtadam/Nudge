@@ -1,0 +1,7 @@
+# build output
+/dist/
+
+# resource/object artifacts
+*.res
+*.obj
+*.o
